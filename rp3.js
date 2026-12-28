@@ -118,7 +118,7 @@ export function*spada(wheel=false,panes=null){
   }
   // 側面ガラスとスライドドア
   const side=(y,z,o=0)=>[s*(profile(y)[1]+o),y,z];
-  const frame=sections.filter(a=>a[0]>=1.005);
+
   const edgeY=[[1.008,-1.572,2.129],[1.06,-1.555,2.125],[1.14,-1.442,2.121],[1.619,-.744,2.086],[1.697,-.572,2.055],[1.728,-.435,1.92]];
   const sill=y=>[side(y,profile(y)[2]+.18),side(y,profile(y)[3]-.18)];
   skin([sill(1.005),sill(1.008)],0,s>0);
