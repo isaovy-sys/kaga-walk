@@ -42,7 +42,7 @@ export function options(store){
    update.append(full,end,info)
   }else if(location.hostname==='appassets.androidplatform.net'){
    const link=document.createElement('a')
-   link.href='https://drive.google.com/file/d/11KYQzLEtGE88uB39WZWxAfRiikxOvxTA/view'
+   link.href='#'
    link.textContent='最新版を開く'
    update.append(link,'Google ドライブからダウンロードして上書き更新')
   }else{
